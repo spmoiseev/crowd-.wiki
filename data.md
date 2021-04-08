@@ -1,12 +1,13 @@
-*Search query*   
+# Search query       
 Web of Science:   
 ```
 TS=(«crowd violence») OR TS=(«crowd intelligence») OR TS=(«crowd madness») OR TS=(«crowd wisdom») OR TS=(«irrational crowd») OR TS=(«rational crowd») OR TS=(«creative crowd»)
 ```
 This resulted with 3025 publications. We downloaded them manually by 500 (files in other file format, full descriptions with cited references). We created the file 'savedrecs_all.txt'.
 
-*Preliminary analysis*   
-We needed to find out if our search results are full, that's we used a saturation search (to see what works are cited a lot, but are not included to our dataset).        
+# Preliminary analysis 
+We needed to find out if our search results are full, that's we used a saturation search (to see what works are cited a lot, but are not included to our dataset).    
+## WoS2Pajek    
 We proceeded the file in WoS2Pajek (don't forget to push the right button and Edit WoS2Pajek with IDLE - Run - Run module). 
 ```
 ** WoS2Pajek 1.5 
@@ -63,7 +64,7 @@ finished: Wed Apr  7 22:53:51 2021
 time used:  0:03:56.031000
 ***
 ```
-**Citation network analysis**
+## Citation network analysis
 Info    
 ```
 1. C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Crowds\Cite.net (99516)
@@ -205,6 +206,6 @@ Indegree -- 2. Extracting from V1 vertices determined by C1 [0] (96493) -- +200:
        104      4179                     20.0000   Arrow KJ, 2008, SCIENCE, V320, P877
 ```
 At first I decided to collect data up to 30 citations, but then decided to continue up to 20 recieved citations. 
-**Extra data collection**
+## Extra data collection
 Take the description of the work -- Google Scholar search -- WoS search by the title (if found - download the WoS description, if not - download from GS in RIS format/ RefMan.   
 
