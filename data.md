@@ -209,3 +209,42 @@ At first I decided to collect data up to 30 citations, but then decided to conti
 ## Extra data collection
 Take the description of the work -- Google Scholar search -- WoS search by the title (if found - download the WoS description, if not - download from GS in RIS format/ RefMan.   
 
+# Run 2
+```
+*** WoS2Pajek 1.5 
+by V. Batagelj, February 23, 2017 / March 23, 2007
+WoS2Pajek parameters
+WoS  dir:  C:\wos2pajek15 (1)
+ML   dir:  c:\Python27\Lib\site-packages\MontyLingua-2.1\Python
+Proj dir:  C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Crowds
+WoS file:  C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Crowds/savedrecs_all.txt
+MaxNum  :  1000000
+step    :  200
+ISI name:  False
+clean   :  True
+keywords:  [True, True, True, False]
+titles  :  True
+index   :  False
+*********************************
+started: Sat Apr 10 00:15:29 2021
+number of works      =  95884
+number of authors    =  54987
+number of journals   =  12232
+number of keywords   =  7630
+number of records    =  3025
+number of duplicates =  4
+clean WoS data  : clean.WoS
+works + titles  : titles.csv
+
+*** FILES:
+year of publication partition: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Crowds\Year.clu
+described / cited only partition: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Crowds\DC.clu
+number of pages vector: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Crowds\NP.vec
+citation network: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Crowds\Cite.net
+works X journals network: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Crowds\WJ.net
+works X keywords network: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Crowds\WK.net
+works X authors  network: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Crowds\WA.net
+finished: Sat Apr 10 00:19:35 2021
+time used:  0:04:06.283000
+***
+```
