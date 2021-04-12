@@ -333,3 +333,38 @@ finished: Mon Apr 12 20:15:00 2021
 time used:  0:04:24.524000
 ***
 ```   
+`Cite.net` - Indegree (DC=0)   
+```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        19                    278.0000   SUROWIEC_J(2004):
+         2       145                     67.0000   KITTUR_A(2008):
+         3       348                     52.0000   HOWE_J(2006):
+         4      6827                     34.0000   [ANONYMO(2012):
+         5      3387                     34.0000   MALONE_T(2009):
+         6      4026                     32.0000   [ANONYMO(2011):
+         7       162                     30.0000   [ANONYMO(2017):
+         8      5552                     28.0000   ARMSTRON_J(2001)30:417
+         9     18336                     28.0000   LE_B(1895):
+        10      2029                     27.0000   DAWID_P(1979)28:20
+        11      6699                     27.0000   [ANONYMO(2016):
+        12     12566                     27.0000   FRANKLIN_M(2011):
+        13      6826                     25.0000   [ANONYMO(2015):
+        14     20314                     25.0000   [ANONYMO(2010):
+        15     17976                     25.0000   [ANONYMO(2013):
+        16      4025                     24.0000   [ANONYMO(2014):
+        17      2312                     24.0000   [ANONYMO(2018):
+        18       560                     23.0000   REYNOLDS_C(1987)21:25
+        19      6819                     22.0000   HASSNER_T(2012):1
+        20      1658                     22.0000   AMABILE_T(1996):
+        21       352                     22.0000   JEPPESEN_L(2006)17:45
+        22      2034                     21.0000   KARGER_D(2011):
+        23         1                     21.0000   ARIELY_D(2000)6:130
+        24      2050                     21.0000   WHITEHIL_J(2009):2035
+        25      7980                     20.0000   CHESBROU_H(2006):
+        26      1439                     20.0000   SIMONS_A(2004)19:453
+        27     21175                     20.0000   URAGUCHI_S(2011)108:20959
+        28      4669                     20.0000   JANIS_I(1982):
+        29     16568                     20.0000   JANIS_I(1972):
+```
+There are some papers in the list wich were included in RIS format, but still are not "seen" by WoS2Pajek as files with full description - probably, according to their info other short names were created for them. But it is RIS, anyway (no info on citations). It is also true for some books (but some books were not found in RIS even). So, lets's use the created networks in this iteration for the future analysis. 
