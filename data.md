@@ -209,7 +209,7 @@ At first I decided to collect data up to 30 citations, but then decided to conti
 ## Extra data collection
 Take the description of the work -- Google Scholar search -- WoS search by the title (if found - download the WoS description, if not - download from GS in RIS format/ RefMan.   
 
-# Preliminary analysis - RUN 1
+# Preliminary analysis - RUN 2
 I realized we didn't need to use ISI names for files creation, and run WoS2Pajek again:    
 ```
 *** WoS2Pajek 1.5 
@@ -249,4 +249,48 @@ finished: Sat Apr 10 00:19:35 2021
 time used:  0:04:06.283000
 ***
 ```
-Then I checked the most cited works in Cite.net (and actually, there were a lot of same works). We additionally collected the info on 62 WoS publications and 27 descriptions in RIS file format (RefMan from Google scholar).    
+Then I checked the most cited works in Cite.net (and actually, there were a lot of same works). We additionally collected the info on 62 WoS publications and 27 descriptions in RIS file format (RefMan from Google scholar).  
+Unite WoS file:     
+```
+setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Crowds/Extra data/Collected data raw/WoS")
+files <- dir()
+files
+if (is.element(el = "ExtraWoS.txt", set = files) == TRUE) file.remove("ExtraWoS.txt")
+for (i in 1:length(files)){
+  tmp <- readLines(files[i])
+  cat(tmp, file = "ExtraWoS.txt", sep = "\n", append = TRUE)
+}
+```
+Unite RiS file:    
+```
+setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Crowds/Extra data/Collected data raw/RIS")
+files <- dir()
+files
+if (is.element(el = "ExtraRIS.txt", set = files) == TRUE) file.remove("ExtraRIS.txt")
+for (i in 1:length(files)){
+  tmp <- readLines(files[i])
+  cat(tmp, file = "ExtraRIS.txt", sep = "\n", append = TRUE)
+}
+```
+RIS to WoS format: 
+```
+ris <- readLines("ExtraRIS.txt")
+T <- ris[nchar(ris)>0]
+writeLines(T,"RISC.txt")
+
+T <- gsub("^JO","SO",
+          gsub("^AD","PI",
+               gsub("^SP","BP",
+                    gsub("^A1","AU",
+                         gsub("^T1","TI",
+                              gsub("^Y1","PY",
+                                   gsub("^PB","PU",
+                                        gsub("^KW","DE",
+                                             gsub("^TY (\\S)(\\S*)","PT \\1",
+                                                  gsub("  -","",ris[nchar(ris)>0]))))))))))
+
+Encoding(T) <- "UTF-8"
+writeLines(T,"ExtraRIS.WoS")
+```
+### Complete database
+`savedrecs_all.txt` + `ExtraWoS.txt` + `ExtraRIS.WOS`
