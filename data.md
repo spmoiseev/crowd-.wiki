@@ -293,4 +293,43 @@ Encoding(T) <- "UTF-8"
 writeLines(T,"ExtraRIS.WoS")
 ```
 ### Complete database
-`savedrecs_all.txt` + `ExtraWoS.txt` + `ExtraRIS.WOS`
+`savedrecs_all.txt` + `ExtraWoS.txt` + `ExtraRIS.WOS` (3024 + 62 + 27) 
+WoS2Pajek: 
+```
+*** WoS2Pajek 1.5 
+by V. Batagelj, February 23, 2017 / March 23, 2007
+
+WoS2Pajek parameters
+WoS  dir:  C:\wos2pajek15 (1)
+ML   dir:  c:\Python27\Lib\site-packages\MontyLingua-2.1\Python
+Proj dir:  C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Crowds\Run3
+WoS file:  C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Crowds/Run3/all records.txt
+MaxNum  :  1000000
+step    :  200
+ISI name:  False
+clean   :  True
+keywords:  [True, True, True, False]
+titles  :  True
+index   :  False
+....
+>>> End of processing of WoS file
+number of works      =  97065
+number of authors    =  55346
+number of journals   =  12284
+number of keywords   =  7668
+number of records    =  3114
+number of duplicates =  10
+clean WoS data  : clean.WoS
+works + titles  : titles.csv
+*** FILES:
+year of publication partition: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Crowds\Run3\Year.clu
+described / cited only partition: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Crowds\Run3\DC.clu
+number of pages vector: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Crowds\Run3\NP.vec
+citation network: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Crowds\Run3\Cite.net
+works X journals network: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Crowds\Run3\WJ.net
+works X keywords network: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Crowds\Run3\WK.net
+works X authors  network: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Crowds\Run3\WA.net
+finished: Mon Apr 12 20:15:00 2021
+time used:  0:04:24.524000
+***
+```   
