@@ -5,7 +5,7 @@ TS=(«crowd violence») OR TS=(«crowd intelligence») OR TS=(«crowd madness»)
 ```
 This resulted with 3025 publications. We downloaded them manually by 500 (files in other file format, full descriptions with cited references). We created the file 'savedrecs_all.txt'.
 
-# Preliminary analysis 
+# Preliminary analysis - RUN 1
 We needed to find out if our search results are full, that's we used a saturation search (to see what works are cited a lot, but are not included to our dataset).    
 ## WoS2Pajek    
 We proceeded the file in WoS2Pajek (don't forget to push the right button and Edit WoS2Pajek with IDLE - Run - Run module). 
@@ -209,7 +209,8 @@ At first I decided to collect data up to 30 citations, but then decided to conti
 ## Extra data collection
 Take the description of the work -- Google Scholar search -- WoS search by the title (if found - download the WoS description, if not - download from GS in RIS format/ RefMan.   
 
-# Run 2
+# Preliminary analysis - RUN 1
+I realized we didn't need to use ISI names for files creation, and run WoS2Pajek again:    
 ```
 *** WoS2Pajek 1.5 
 by V. Batagelj, February 23, 2017 / March 23, 2007
@@ -248,3 +249,4 @@ finished: Sat Apr 10 00:19:35 2021
 time used:  0:04:06.283000
 ***
 ```
+Then I checked the most cited works in Cite.net (and actually, there were a lot of same works). We additionally collected the info on 62 WoS publications and 27 descriptions in RIS file format (RefMan from Google scholar).    
