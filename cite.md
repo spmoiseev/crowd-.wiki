@@ -437,15 +437,15 @@ We got 153 islands
         17         6    0.0828      6925   95.5964 LEE_W(2001):
         18         6    0.0828      6931   95.6792 ZHANG_T(2016)75:7327
 ```
-Island 1 -- looks like it is similar to Main Path and Key Routes     
-Island 2 -- Biology, e.g. Spontaneous Crowding of Ribosomes and Proteins inside Vesicle 
-Island 3 -- Medicine, e.g. wisdom teeth    
-Island 4 -- about crowds and their negative behavior (?)    
-Island 5 -- modeling, simulation     
-Island 6 -- night life, agression, alcohol    
-Island 7 -- Crowd Behavior Analysis     
-Island 8 and 9 -- Crowdsourcing   
-Island 10 -- something on language    
+Island 1 -- Group/swarm intelligence and crowd wisdom    
+- Island 2 -- Biology, e.g. Spontaneous Crowding of Ribosomes and Proteins inside Vesicle 
+- Island 3 -- Medicine, e.g. wisdom teeth    
+Island 4 -- Collective violence and contemporary crowd theory    
+Island 5 -- Crowd behavior simulation    
+- Island 6 -- Night life, agression, alcohol    
+Island 7 -- Crowd behavior analysis     
+Island 8 and 9 -- Crowdsourcing & crowdfunding  ——  Reconfiguring the sociology of the crowd: exploring crowdsourcing
+- Island 10 -- something on language    
 
 ## CiteB Indegree distribution 
 ```
