@@ -407,8 +407,8 @@ Acyclic Network -- Create Weighted network + Vector -- Traversal weights -- Sear
 Acyclic Network -- Create Subnetwork -- Main paths -- Global search -- Main path      
 65 nodes - file `MainPath`    
 **Key routes: **       
-the same, but Key Routes      
-142 nodes - file `KeyRoutes`      
+the same, but Key Routes [1-30]      
+97 nodes - file `KeyRoutes`      
 We got the titles for these files. 
 **Islands: **
 Create partition -- Islands -- Generate networks with islands     
@@ -445,17 +445,8 @@ Island 7 -- Crowd Behavior Analysis
 Island 8 and 9 -- Crowdsourcing   
 Island 10 -- something on language    
 
-
-
-
-
-
-
-
-  
-
-
-   
+## Cite distribution 
+Indegree distribution 
 
 
 
