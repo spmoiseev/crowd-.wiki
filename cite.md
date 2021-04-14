@@ -1,5 +1,5 @@
 # Citation network analysis
-### Info
+### Cite network - Info
 ```
 1. C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Crowds\Run3\Cite.net (97065)
 ==============================================================================
@@ -141,6 +141,8 @@ Highest values:
         99      8826                     22.0000   MALONE_T(2010)51:21
        100       131                     22.0000   MAJCHRZA_A(2013)22:257
 ```
+
+### Merging -- CiteS
 We need to merge  SUROWIEC_J(2004) и SUROWIEC_J(2005): 31, 1554       
 ```
 Network / Info / Vertex Label -> Vertex Number 
@@ -148,6 +150,7 @@ Create constant partition [0]
 Open partition - Change vertices 31 and 1554 to 1 
 Operations - Network + Partition - Shrink network [the cluster which will not be shrunk = 0] 
 ```
+The file `CiteS`        
 We have one vertex less: `CiteS_Shrinking N6 according to C6 [1,0] (97064)` +10 works:
 ```
       Rank    Vertex                       Value   Id
@@ -163,7 +166,7 @@ We have one vertex less: `CiteS_Shrinking N6 according to C6 [1,0] (97064)` +10 
          9       149                     53.0000   POETZ_M(2012)29:245
         10        28                     52.0000   PAGE_S(2007):
 ```      
-
+It worked! 
 Now we need to shrink partitions `Year` and `DC` as well. We decided to do it manually.    
 File `Year.clu` has 2 lines before the first line with the year, so we will need to delete line number:         
 31 -> 33     
@@ -172,7 +175,7 @@ and add new line with the year 2004 as the first line (as in the network `CiteS`
 We get file `YearN.clu`. 
 The same is done for the file `DC.clu`, we get new file `DCn.clu`       
   
-**TOP-Indegree with descriptions **
+**TOP-Indegree with descriptions**         
 Get the full descriptions from the titles file:     
 -- Made partition by indegree    
 -- Binarized partition with the treshold 22     
@@ -180,7 +183,6 @@ Get the full descriptions from the titles file:
 -- Exracted subnetwork `Cite_Indegree+` and subvector    
 ```
 setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Crowds/Run3")
-
 description <- function(netFile,csvFile,T){
   f <- function(L){
     s <- unlist(strsplit(L,"[[:space:]]+"))
@@ -219,9 +221,9 @@ T <- read.csv('titles.csv',sep=";",colClasses="character")
 T$code <- 1
 d <- description(netFile = 'Cite_Indegree+.net', csvFile = 'titles_CiteIndegree+.csv', T = T)
 ```
-
+## Bounded network CiteB
 ### Removing anonimous works
-Create Partition - Vertex labels Mathcing Regular Expression - ANONYMO
+Create Partition - Vertex labels Mathcing Regular Expression - ANONYMO (to be used further)    
 ```
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
@@ -239,7 +241,7 @@ Partition - Binarize partition (anonymous works = 0)
  ----------------------------------------------------------------
        Sum     97064  100.0000
 ```
-### Bounded network
+### Boundary for network CiteB
 DCn.clu: 
 ```
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
@@ -325,7 +327,7 @@ Partitions -- Min (two rules)
 Operations -- Network + Partitions -- Extract subnetwork [1]       
 File `CiteB.net`
 
-### Boundary network CiteB
+## Boundary network CiteB analysis
 ```
 12. CiteB_Extracting N8 according to C26 [1] (7242)
 ==============================================================================
@@ -445,8 +447,7 @@ Island 7 -- Crowd Behavior Analysis
 Island 8 and 9 -- Crowdsourcing   
 Island 10 -- something on language    
 
-## Cite distribution 
-Indegree distribution 
+## CiteB Indegree distribution 
 ```
 # Indegree 
 d <- read.csv("./CiteS_Indegree.vec",header=FALSE,skip=1)$V1
