@@ -447,6 +447,16 @@ Island 7 -- Crowd behavior analysis
 Island 8 and 9 -- Crowdsourcing & crowdfunding  ——  Reconfiguring the sociology of the crowd: exploring crowdsourcing
 - Island 10 -- something on language    
 
+## Global main path through the seeds
+Use network `Cit.weights SPC(7244).net` (Bounded network after all simplification and the Preprint transformation)        
+Choose the works (we selected 5 of them), make Partition with them       
+```
+Partition - Constant Partition [0]
+Info - Vertex label -> Vertex Number (find the numbers of the selected works)
+Go to Constant Partition - View \ Edit mode - Change 0 to 1      
+```
+
+P
 ## CiteB Indegree distribution 
 ```
 # Indegree 
