@@ -455,8 +455,9 @@ Partition - Constant Partition [0]
 Info - Vertex label -> Vertex Number (find the numbers of the selected works)
 Go to Constant Partition - View \ Edit mode - Change 0 to 1      
 ```
+Partition - Make Cluster     
+Network - Acyclic network - Create Subnetwork - Main path - Global search - Through vertices in cluster     
 
-P
 ## CiteB Indegree distribution 
 ```
 # Indegree 
